@@ -1,0 +1,6 @@
+{
+  "name": "JSAtlas — fastappliedchemistry",
+  "description": "Thư viện tính toán thuần & dựng hình SceneIR cho Hóa học Ứng dụng (fastappliedchemistry) kèm ứng dụng kiểm soát API & sandbox chạy thử JSAtlas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

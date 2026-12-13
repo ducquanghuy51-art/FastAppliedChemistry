@@ -1,0 +1,37 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "experimentalDecorators": true,
+    "useDefineForClassFields": false,
+    "module": "ESNext",
+    "types": ["vite/client"],
+    "lib": [
+      "ES2022",
+      "DOM",
+      "DOM.Iterable"
+    ],
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "skipLibCheck": true,
+    "moduleResolution": "bundler",
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "allowJs": true,
+    "jsx": "react-jsx",
+    "paths": {
+      "@/*": ["./*"],
+      "fastappliedchemistry": ["./src/packages/fastappliedchemistry/index.ts"],
+      "fastappliedchemistry/ir": ["./src/packages/fastappliedchemistry/ir/index.ts"],
+      "fastappliedchemistry/svg": ["./src/packages/fastappliedchemistry/drivers/svg/index.ts"],
+      "fastappliedchemistry/canvas": ["./src/packages/fastappliedchemistry/drivers/canvas/index.ts"],
+      "fastappliedchemistry/themes": ["./src/packages/fastappliedchemistry/themes/index.ts"],
+      "fastappliedchemistry/errors": ["./src/packages/fastappliedchemistry/errors/index.ts"],
+      "fastappliedchemistry/serialization": ["./src/packages/fastappliedchemistry/serialization/index.ts"],
+      "fastappliedchemistry/types": ["./src/packages/fastappliedchemistry/types/index.ts"]
+    },
+    "allowImportingTsExtensions": true,
+    "noEmit": true
+  },
+  "exclude": ["dist", "src/packages/fastappliedchemistry/tests"]
+}
